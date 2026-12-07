@@ -21,4 +21,8 @@ Run `assignment1/vae_mnist.ipynb` top to bottom. It downloads MNIST to `assignme
 
 ### Assignment 2: Sampling
 
-Run `assignment2/sampling.ipynb` top to bottom (a few seconds). It estimates $\mathbb E[x^2]$ under an unnormalised 1D density with rejection sampling (uniform and normal proposal) and self-normalised importance sampling for $N \in \{10, 100, 1000\}$ with 1000 repetitions each, and saves the figures to `assignment2/figures/`.
+Run `assignment2/sampling.ipynb` top to bottom. It estimates $\mathbb E[x^2]$ under an unnormalised 1D density with rejection sampling (uniform and normal proposal) and self-normalised importance sampling for $N \in \{10, 100, 1000\}$ with 1000 repetitions each, and saves the figures to `assignment2/figures/`.
+
+### Assignment 2: Gaussian processes
+
+Download `co2_mm_mlo.csv` from the course page into `assignment2/data/` (git-ignored), then run `assignment2/programming_gps.ipynb` top to bottom. It draws samples from a GP prior with a Gaussian kernel, then uses the GP posterior to forecast Mauna Loa CO2 for 1968–1973 from the 1958–1968 data, with a 95% interval. Figures are saved to `assignment2/figures/`.
